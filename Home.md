@@ -1,24 +1,3 @@
-<div align="center">
-  <img width="100px" src="https://skillicons.dev/icons?i=md" alt="Markdown Icon">
-  <h1>README Template</h1>
-  <a href="https://github.com/RanitManik/README-Template"><strong>Explore the docs »</strong></a>
-  <br>
-  <br>
-  <a href="https://github.com/RanitManik/README-Template">View Demo</a>
-  ·
-  <a href=".github/ISSUE_TEMPLATE/bug_report.md">Report Bug</a>
-  ·
-  <a href=".github/ISSUE_TEMPLATE/feature_request.md">Request Feature</a>
-  <br/>
-  <br/>
-
-![GitHub Created At](https://img.shields.io/github/created-at/RanitManik/README-Template)
-![GitHub License](https://img.shields.io/github/license/RanitManik/README-Template)
-![GitHub repo size](https://img.shields.io/github/repo-size/RanitManik/README-Template)
-![GitHub Discussions](https://img.shields.io/github/discussions/RanitManik/README-Template)
-![GitHub Release](https://img.shields.io/github/v/release/RanitManik/README-Template)
-
-</div>
 
 Welcome to the README Template project wiki! Here you will find all the information you need to get started, contribute, and make the most out of this template. This wiki is structured to guide you through the various aspects of the project, providing detailed instructions and useful tips.
 
