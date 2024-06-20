@@ -1,5 +1,5 @@
 
-Welcome to the README Template project wiki! Here you will find all the information you need to get started, contribute, and make the most out of this template. This wiki is structured to guide you through the various aspects of the project, providing detailed instructions and useful tips.
+Welcome to the Project Starter Template project wiki! Here you will find all the information you need to get started, contribute, and make the most out of this template. This wiki is structured to guide you through the various aspects of the project, providing detailed instructions and useful tips.
 
 ---
 
@@ -18,7 +18,7 @@ Welcome to the README Template project wiki! Here you will find all the informat
 
 ### Introduction
 
-The README Template is designed to help you create comprehensive, professional, and high-quality README files with minimal effort. This template ensures your documentation meets community standards and helps you effectively communicate the purpose, setup, and usage of your project.
+The Project Starter Template is designed to help you create comprehensive, professional, and high-quality README files with minimal effort. This template ensures your documentation meets community standards and helps you effectively communicate the purpose, setup, and usage of your project.
 
 ---
 
@@ -42,11 +42,11 @@ To get a local copy up and running, follow these simple steps:
 
 1. Clone the repo:
    ```sh
-   git clone https://github.com/RanitManik/README-Template.git
+   git clone https://github.com/RanitManik/Project-Starter-Template.git
    ```
 2. Navigate to the project directory:
    ```sh
-   cd README-Template
+   cd Project-Starter-Template
    ```
 3. Install NPM packages:
    ```sh
@@ -57,7 +57,7 @@ To get a local copy up and running, follow these simple steps:
 
 ### Customization Guide
 
-To tailor the README template to your project's needs, update the following sections:
+To tailor the Project Starter template to your project's needs, update the following sections:
 
 #### What to Change?
 
@@ -122,7 +122,7 @@ Refer to the [Contribution Guidelines](.github/CONTRIBUTING.md) for more details
 
 We would like to thank the following resources and projects:
 
-- [Best-README-Template](https://github.com/othneildrew/Best-README-Template)
+- [Best-Project-Starter-Template](https://github.com/othneildrew/Best-README-Template)
 - [Markdown Badges](https://github.com/Ileriayo/markdown-badges)
 - [shields.io](https://shields.io/)
 - [Skill Icons](https://github.com/tandpfun/skill-icons)
@@ -140,4 +140,4 @@ We look forward to your contributions and feedback! 🚀
 
 ---
 
-This wiki provides a comprehensive guide for users and contributors, ensuring everyone can easily navigate and utilize the README template effectively.
+This wiki provides a comprehensive guide for users and contributors, ensuring everyone can easily navigate and utilize the Project Starter template effectively.
