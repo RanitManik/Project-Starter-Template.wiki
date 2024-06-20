@@ -18,7 +18,7 @@ Welcome to the Project Starter Template project wiki! Here you will find all the
 
 ### Introduction
 
-The Project Starter Template is designed to help you create comprehensive, professional, and high-quality README files with minimal effort. This template ensures your documentation meets community standards and helps you effectively communicate the purpose, setup, and usage of your project.
+The Project Starter Template is designed to help you create comprehensive, professional, and high-quality starter files with minimal effort. This template ensures your documentation meets community standards and helps you effectively communicate the purpose, setup, and usage of your project.
 
 ---
 
